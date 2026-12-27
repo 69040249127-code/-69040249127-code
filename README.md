@@ -1,8 +1,8 @@
-\<h1 align="center">🎮 Hi, I'm Songpol!\</h1>
+<h1 align="center">🎮 Hi, I'm Songpol!</h1>
 
-\<h3 align="center">🎮 Gamer | 💻 Computer Science Student | 🧑‍💻 Beginner Developer\</h3>
+<h3 align="center">🎮 Gamer | 💻 Computer Science Student | 🧑‍💻 Beginner Developer</h3>
 
-\<p align="center">   Welcome to my GitHub Profile! \</p>
+<p align="center">Welcome to my GitHub Profile!</p>
 
 ---
 
@@ -16,7 +16,9 @@
 
 ## 🛠️ Languages & Tools
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,python,c,git,github,vscode](https://skillicons.dev/icons?i=html,css,python,c,git,github,vscode)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,python,c,git,github,vscode" />
+</p>
 
 ## 🎯 My Interests
 
@@ -28,10 +30,12 @@
 
 ## 📊 GitHub Stats
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight)" /> \</p>
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=69040249127-code&show_icons=true&theme=tokyonight" />
+</p>
 
 ---
 
-\<p align="center">
-&#x20; 🎮 Keep Playing | 💻 Keep Coding | 🚀 Keep Learning
-\</p>
+<p align="center">
+🎮 Keep Playing | 💻 Keep Coding | 🚀 Keep Learning
+</p>
